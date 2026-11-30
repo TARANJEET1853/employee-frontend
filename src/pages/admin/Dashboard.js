@@ -111,7 +111,7 @@ useEffect(() => {
       <h1 style={styles.heading}>Dashboard</h1>
 
       <p style={styles.welcome}>
-        Welcome back, Admin
+        Welcome Back, Admin
       </p>
 
       <div style={styles.statsContainer}>
